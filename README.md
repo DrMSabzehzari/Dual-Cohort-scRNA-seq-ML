@@ -1,7 +1,7 @@
 # Arabidopsis Root Phenylpropanoid Dual-Cohort Study
 
 Reproducible analysis repository accompanying:
-*Leakage-free dual-cohort single-cell transcriptomics and explainable machine learning resolve phenylpropanoid biosynthesis bottlenecks in Arabidopsis thaliana roots* (prepared for *BMC Biotechnology*).
+*Leakage-free dual-cohort single-cell transcriptomics and explainable machine learning resolve phenylpropanoid biosynthesis bottlenecks in Arabidopsis thaliana roots*.
 
 ## Directory Structure
 - `manuscript/` — Publication-ready Word manuscript (`.docx` with native OMML equations and embedded 300 DPI figures).
